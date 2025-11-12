@@ -1,0 +1,10 @@
+[package]
+name = "rustProject"
+version = "0.1.0"
+authors = ["Preet Desai <desaip28@students.rowan.edu>"]
+edition = "2024"
+description = "This project/crate calculates a person's GPA depending on the classes they take."
+license = "MIT"
+[dependencies]
+csv = "1.4.0"
+serde = {version = "1.0.228", features = ["derive"]}
