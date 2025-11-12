@@ -21,7 +21,7 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "This project/crate calculates a person's GPA depending on the classes they take."
-readme = false
+readme = "README.md"
 license = "MIT"
 
 [[bin]]
